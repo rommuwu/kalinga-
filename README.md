@@ -316,6 +316,7 @@ Kalinga was founded by a team of friends who shared one dream: a home for Odia p
 | **Schneider** | `@__.schneider.__` |
 | **Ron** | `@ron.ly` |
 | **Rexxworm** | `@themightyrexgebaiter0545` |
+| **Unholy** | `@galeech.banda` |
 
 With the support of our admins and moderators, they built Kalinga into the community it is today.
 
