@@ -319,8 +319,6 @@ Kalinga was founded by a team of friends who shared one dream: a home for Odia p
 
 With the support of our admins and moderators, they built Kalinga into the community it is today.
 
-With the support of our admins and moderators, they built Kalinga into the community it is today.
-
 
 **Journey so far**
 
