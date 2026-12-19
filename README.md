@@ -52,7 +52,7 @@
 | **Language** | ଓଡ଼ିଆ, Odia, English, Hinglish |
 | **Purpose** | Odia community, chill, friendship, culture |
 | **Not for** | Dating, simping, drama |
-| **Founded** | `<!-- EDIT: DD Month YYYY -->` |
+| **Founded** | `08,July,2026` |
 
 ---
 
