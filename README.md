@@ -292,8 +292,8 @@
 
 | Name | Discord | Instagram |
 |:---:|:---:|:---:|
-| `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
-| `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
+| `Unholy` | `galeech.banda` | `<!-- @handle -->` |
+| `Christopher Nolan` | `royal_elite.fx` | `<!-- @handle -->` |
 
 > Need help or want to report something? Use the support/ticket channel in the server, or message a moderator.
 
@@ -309,15 +309,28 @@
 
 **Founded by**
 
-`<!-- EDIT: Founder name(s) -->`
+Kalinga was founded by a team of friends who shared one dream: a home for Odia people on Discord.
+
+| Founder | Discord |
+|:---:|:---:|
+| **Schneider** | `@__.schneider.__` |
+| **Ron** | `ron.ly` |
+| **Rexxworm** | `themightyrexgebaiter0545` |
+
+With the support of our admins and moderators, they built Kalinga into the community it is today.
+
+With the support of our admins and moderators, they built Kalinga into the community it is today.
+
 
 **Journey so far**
 
 | When | Milestone |
 |:---:|---|
-| `<!-- EDIT -->` | Kalinga was founded |
-| `<!-- EDIT -->` | First 100 members |
-| `<!-- EDIT -->` | `<!-- EDIT -->` |
+| July 2026 | Kalinga was founded |
+| August 2026 | First 100 members |
+| January 2027 | Crossed 500 members |
+| April 2027 | Crossed 1,000 members |
+| Today | Still growing with you |
 
 ---
 
