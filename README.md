@@ -1,14 +1,11 @@
-# kalinga-
-Kalinga is the official Odia Discord community, a home for Odia people and everyone who loves Odisha. Chat, make friends, share culture, music and memes in a safe, respectful and no-dating space. Read our rules in English, Odia and Odia-English, meet the team, discover our story and join the server through the links inside.
-
 <div align="center">
 
-<img src="assets/banner.gif" alt="Kalinga Banner" width="100%"/>
+<img src="banner.gif" alt="Kalinga Banner" width="100%"/>
 
 <br/>
 <br/>
 
-<img src="assets/logo.webp" alt="Kalinga Logo" width="220"/>
+<img src="logo.webp" alt="Kalinga Logo" width="220"/>
 
 <br/>
 
