@@ -60,7 +60,7 @@
 
 | Total Members | Online Now | Staff | Created |
 |:---:|:---:|:---:|:---:|
-| `<!-- EDIT -->` | `<!-- EDIT -->` | `<!-- EDIT -->` | `<!-- EDIT -->` |
+| `486` | `86` | `4` | `Wednesday-08,07,2026-12:46 PM` |
 
 ---
 
@@ -278,15 +278,15 @@
 
 | Role | Name | Discord | Instagram |
 |:---:|:---:|:---:|:---:|
-| **Owner** | `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
-| **Co-Owner** | `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
+| **Owner** | `Nikki` | `@nikki_vrm` | `<!-- @handle -->` |
+| **Co-Owner** | `Schneider` | `@__.schneider.__` | `<!-- @handle -->` |
 
 ### Admins
 
 | Name | Discord | Instagram |
 |:---:|:---:|:---:|
-| `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
-| `<!-- EDIT -->` | `<!-- @username -->` | `<!-- @handle -->` |
+| `Rexxworm` | `@themightyrexgebaiter0545` | `<!-- @handle -->` |
+| `Ron ⁠♡` | `@ron.ly` | `<!-- @handle -->` |
 
 ### Moderators
 
@@ -338,8 +338,8 @@ Kalinga is listed on these server directories. Leave a review or bump us to help
 
 | Platform | Link |
 |:---|:---|
-| **Discord (Join)** | https://discord.me/kalinga |
-| **Instagram** | |
+| **Discord (Join)** | https://discord.gg/9y2YzgayXb |
+| **Instagram** | https://www.instagram.com/kalingadc |
 | **Reddit** | [r/kalingahub](https://www.reddit.com/r/kalingahub) |
 | | |
 | | |
