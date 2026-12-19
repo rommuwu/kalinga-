@@ -314,8 +314,8 @@ Kalinga was founded by a team of friends who shared one dream: a home for Odia p
 | Founder | Discord |
 |:---:|:---:|
 | **Schneider** | `@__.schneider.__` |
-| **Ron** | `ron.ly` |
-| **Rexxworm** | `themightyrexgebaiter0545` |
+| **Ron** | `@ron.ly` |
+| **Rexxworm** | `@themightyrexgebaiter0545` |
 
 With the support of our admins and moderators, they built Kalinga into the community it is today.
 
