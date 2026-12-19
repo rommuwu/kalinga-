@@ -19,7 +19,7 @@
 
 [![Online](https://img.shields.io/discord/1524313207001321482?label=Online&logo=discord&logoColor=white&color=F5900B&style=for-the-badge)](https://discord.me/kalinga)
 [![Reddit](https://img.shields.io/reddit/subreddit-subscribers/kalingahub?label=r%2Fkalingahub&logo=reddit&logoColor=white&color=FF4500&style=for-the-badge)](https://www.reddit.com/r/kalingahub)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)]()
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://www.instagram.com/kalingadc)
 
 <br/>
 
