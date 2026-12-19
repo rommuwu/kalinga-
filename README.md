@@ -23,7 +23,7 @@
 
 <br/>
 
-[![Join the Server](https://img.shields.io/badge/JOIN_THE_SERVER-5865F2?logo=discord&logoColor=white&style=for-the-badge&labelColor=F5900B)](https://discord.me/kalinga)
+[![Join the Server](https://img.shields.io/badge/JOIN_THE_SERVER-5865F2?logo=discord&logoColor=white&style=for-the-badge&labelColor=F5900B)](https://discord.gg/9y2YzgayXb)
 
 </div>
 
